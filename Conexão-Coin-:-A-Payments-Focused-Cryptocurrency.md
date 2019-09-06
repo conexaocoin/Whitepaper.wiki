@@ -2,8 +2,7 @@
 
 				
 			
-     ![Conexão coin -Uma criptomoeda com foco em pagamentos](https://upload.wikimedia.org/wikipedia/commons/f/f8/Conexao_coin_logotipo.png)
-
+     ![conexao coin](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Conexao_coin_logotipo.png/300px-Conexao_coin_logotipo.png)
 
 
 Segundo a equipe, a CONEXÃO COIN desde sua criação o foco da COINN é 
