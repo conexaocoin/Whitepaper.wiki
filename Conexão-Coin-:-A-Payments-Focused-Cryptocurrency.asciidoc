@@ -1,422 +1,211 @@
- 
-               Criptomoeda 
+Cryptocurrency
 
-				
-			
-     
+According to the team, the COIN CONNECTION since its inception COINN's focus is to drive adoption among a large number of consumers number of consumers and merchants.
 
+Content
 
+N ° Subject Page Introduction………………………………………………………… …………………… 3
 
-Segundo a equipe, a CONEXÃO COIN desde sua criação o foco da COINN é 
- impulsionar a adoção entre um grande número de consumidores número
-      de consumidores e comerciantes. 			
-					
+What is the COINN Coin Connection………………………………………………………… ………………… 4
 
+What is the valuation perspective?…………………………………………… 4
 
+How to get Coin Connection?………………………………………………………… …… ..
 
-Conteúdo
-							
-					
-N° Assunto Página				
-					Introdução............................................................................................. 3
- 						
-O que é a Conexão coin COINN....................................................................................... 4
- 						
-O que é a perspectiva de valorização?...................................................... 4
- 						
-Como adquirir Conexão coin?............................................................................. 
- 						
-Como a Conexão coin  funciona?......................................................................... 5
- 						
-Qual a dificuldade para fazer um pagamento Conexão coin?.................................6
- 						
-Posso ganhar dinheiro com a Conexão coin?....................................................... 6
- 						
-Quais são as vantagens da Conexão coin?...........................................................6
- 							
-a) Escolha suas taxas
- b) Menos riscos para os comerciantes c) Segurança e controle
- d) Transparente e neutro
- 						
-Conexão coin é totalmente virtual e imaterial?.................................................... 7
- 						
-A Conexão coin  é anonimo?............................................................................... 7
- 						
-O que acontece quando a Conexão coin são perdidos?.......................................... 7
- 						
-E quanto a impostos?.............................................................................. 7
- 						
-Conexão coin é útil para atividades ilegais?......................................................... 8
- 						
-Conexão coin pode ser regulamentado?.............................................................. 8 						
-O que determina o preço da Conexão coin?........................................................ 8
- 								 					
-17. Como será a distribuição da Conexão coin?......................................................... 9 18. Por que Coinn têm valor?...................................................................... 9 19. E quanto à proteção do consumidor e a Conexão coin?........................................ 9 20. Esclarecimentos sobre Blockchain e CoinMarketCap................................... 9 21. Coinn é um esquema pirâmide?.............................................................. 9 22. Bitreal não beneficia os que aderiram primeiro?........................................ 10 23. A quantidade finita de Conexão coin não será uma limitação?............................. 10 24. E se alguém comprasse todos os Conexão coin existentes?................................ 10 25. Por que eu tenho que esperar confirmações?............................................ 10 26. Quanto será a taxa de transação?............................................................ 10 27. E se eu receber Conexão coin quando o meu celular estiver desligado?............... 11 28. Conclusão...............................................................................................11 
-				
-			
-		
+How does the Coin Connection work?………………………………………………………… ……. 5th
 
+How Difficult to Make a Coin Connection Payment?…………………………… 6
 
+Can I make money with Connection coin?……………………………………………. 6th
 
+What are the advantages of Coin Connection?……………………………………………… ..6
 
+a) Choose your rates b) Less risk for traders c) Safety and control d) Transparent and neutral
 
+Is coin connection totally virtual and immaterial?…………………………………………. 7th
 
-		 	 	 		
-			
-				
-					
-Introdução
-				
-			
-			
-				
-					
-O comércio na Internet passou a depender quase exclusivamente de instituições financeiras que servem como intermediários para processar pagamentos eletrônicos. O sistema não funciona bem o suficiente, e ainda sofre com as fraquezas inerentes do modelo baseado em confiança. Transações completamente não reversíveis não são realmente possíveis, uma vez que as instituições financeiras não podem evitar a mediação de disputas. Com a possibilidade de reversão, a necessidade de confiança se espalha. Os comerciantes devem ter cuidado com seus clientes, pedindo mais informações do que precisariam.
-					
-O que é necessário, é um sistema de pagamento eletrônico baseado em prova criptográfica em vez de confiança, permitindo que duas partes interessadas negociem diretamente entre si sem a necessidade de um terceiro confiável. As transações que são computacionalmente irreversíveis protegeriam os vendedores de fraude, e mecanismos de depósito de rotina poderiam ser facilmente implementados para proteger os compradores.
-					
-Neste relatório, você verá que a solução para estes problemas é usar uma moeda digital criptografada, com bases sólidas e que mostra uma perspectiva para seus usuários, a criptomoeda ConexaoCoin. 
-				
-			
-			 		
+Is the Coin Connection anonymous?………………………………………………………… …………. 7th
 
-		 	 	 		
-			
-				
-					
-O que é a Conexão Coin ( COINN) ?
-				
-			
-			
-				
-					
-COINN é uma moeda completamente digital e descentralizada, onde os usuários é que gerenciam o sistema, sem necessidade de intermediador ou autoridade central. Pode ser transferida de uma pessoa à outra via internet ou fisicamente se for impresso como uma nota de dinheiro, sem passar por um banco ou intermediário, sua conta não pode ser congelada, é possível usar em qualquer país. Não existem pré-requisitos ou limites arbitrários. A COINN  é a primeira criptomoeda que possui uma perspectiva de valorização.
-					
-O que é a perspectiva de valorização?
-					
-É uma noção clara da previsão de valorização do COINN. Ter uma estimativa da evolução dos preços é do interesse de todos os usuários, é o que faltava no o mundo das criptomoedas, isso quebra o tabu das especulações e encoraja todos os tipos de negociadores. Pois um mercado com uma base firme e preços estipulados é um cenário compreensível e justo para todos. A COINN possui a quantidade de 1 Bilhão de unidades, que são distribuídas em 500 lotes, o primeiro lote custa  $ 3,43 USD
- (quarenta e
-				
-			
-			
-				
-					
-três centavos), e cada lote seguinte custará 2,2% mais caro, e as diminuem exponencialmente uma dezena de milhar.
-					
-Exemplo dos lotes:
-					
-Do lote 001 até o 100 - 50.000 mil unidades de Do lote 101 até o 200 - 40.000 mil unidades de Do lote 201 até o 300 - 30.000 mil unidades de Do lote 301 até o 400 - 20.000 mil unidades de Do lote 401 até o 500 - 10.000 mil unidades de
-					
-Exemplo dos preços da COINN por lote:
-					
-Lotes 1 COINN
-					
-001° 00.000,43 010° 00.000,52 011° 00.000,53
-					
-						 							
-050°  00.001,25
- 						
-						 							
-051°  00.001,28
- 						
-					 					
-						 							
-200°  00.032,67
- 						
-						 							
-201°  00.033,39
- 						
-					 					
-						 							
-400°  00.371,52
- 						
-						 							
-401°  02.537,32
- 						
-					 					
-500° 22.359,67
-				
-				
-					
-unidades por lote
-					
+What happens when the coin connection is lost?………………………………… 7
+
+What about taxes?…………………………………………………………… ……… 7
+
+Coin connection useful for illegal activities?……………………………………………… 8
+
+Can coin connection be regulated?…………………………………………………… 8 8 which determines the price of the coin connection?…………………………………………… 8
+
+What will the distribution of the Coin Connection be like?……………………………………………… 9 18. Por Coinn have value?…………………………………………………………… . 19. What about consumer protection and the Coin Connection?…………………………………. 9 20. Clarifications about Blockchain and CoinMarketCap…………………………… .. 9 21. Coinn is a pyramid scheme?……………… ……………………………………… .. 9 22. Does Bitreal not benefit those who joined first?……… …………………………. 10 23. Is the finite amount of coin Connections not a limitation?……………………… .. 10 24. What if someone bought all existing Coin Connections?…… …………………… .. 10 25. Why do I have to wait for confirmations?…………………………… ………… .. 10 26. How much will the transaction fee be?……………………………………… …………… 10 27.
+
+Introduction
+
+Internet commerce has come to rely almost exclusively on financial institutions that serve as intermediaries for processing electronic payments. The system does not work well enough, and still suffers from the inherent weaknesses of the trust-based model. Completely non-reversible transactions are not really possible as financial institutions cannot avoid dispute mediation. With the possibility of reversal, the need for trust spreads. Marketers should be careful with their customers, asking for more information than they would need.
+
+What is needed is a cryptographic proof-based rather than reliable electronic payment system, allowing two stakeholders to negotiate directly with each other without the need for a trusted third party. Transactions that are computationally irreversible would protect sellers from fraud, and routine deposit mechanisms could easily be implemented to protect buyers.
+
+In this report, you will find that the solution to these problems is to use a solid-based encrypted digital currency that shows a perspective for its users, the ConexaoCoin cryptocurrency.
+
+What is Coin Connection (COINN)?
+
+COINN is a completely digital and decentralized currency where users manage the system without the need for intermediary or central authority. It can be transferred from one person to another via the internet or physically if it is printed as a money bill, without going through a bank or intermediary, your account cannot be frozen, you can use it in any country. There are no prerequisites or arbitrary limits. COINN is the first cryptocurrency that has a valuation perspective.
+
+What is the valuation perspective?
+
+It is a clear notion of COINN's valuation forecast. Having an estimate of price developments is in the interest of all users, what is lacking in the world of cryptocurrencies, this breaks the speculation taboo and encourages all types of traders. For a market with a firm base and stipulated prices is an understandable and fair scenario for everyone. COINN has a quantity of 1 Billion units, which are distributed in 500 lots, the first lot costs $ 3.43 USD.
+
+three cents), and each next lot will cost 2.2% more, and they will decrease them exponentially by a dozen thousand.
+
+Example of lots:
+
+From lot 001 to 100 - 50,000 thousand units From lot 101 to 200 - 40,000 thousand units From lot 201 to 300 - 30,000 thousand units From lot 301 to 400 - 20,000 thousand units From lot 401 to 500 - 10,000 thousand units of
+
+Example of COINN prices per lot:
+
+Lots 1 COINN
+
+001 ° 00.000.43 010 ° 00.000.52 011 ° 00.000.53
+
+050 ° 00.001,25
+
+051 ° 00.001,28
+
+200 ° 00.032.67
+
+201 ° 00,033.39
+
+400 ° 00,371.52
+
+401 ° 02.537.32
+
+500 ° 22,359.67
+
+units per lot
+
 COINN. COINN. COINNl. COINN. COINN
 
+How to get COINN?
 
+a) Buy at the official exchange office - COINN is launched at ForkDelta exchange because it is decentralized, a free and innovative environment where you buy and sell your COINN at any time without intermediaries, restrictions or prerequisites: https: //forkdelta.app/#0x106f2d734e12545b4d78fc057934905508f1fe24-ETH
 
-		 	 	 		
-			
-				
-					
-Como adquirir COINN ?
-				
-			
-			
-				
-					
-a) Comprar na casa de câmbio oficial - o lançamento da COINN é na casa de câmbio ForkDelta, porque é descentralizada, um ambiente livre e inovador, onde você compra e vende seus COINN a qualquer momento sem intermediários, restrições ou pré requisitos: https://forkdelta.app/#0x106f2d734e12545b4d78fc057934905508f1fe24-ETH
-					
-b) Como pagamento de bens ou serviços - aceite COINN como forma de pagamento. c) Variados - compre com revendedores lojistas, casuais, outras casas de câmbio, etc.
-					
-Como a Conexão Coin  funciona?
-					
-A  Conexão coin  fica armazenada numa conta digital, tecnicamente chamada de carteira, que é semelhante a uma conta no banco, onde o usuário envia e recebe bitreais. Mas diferente de qualquer administração, uma conta COINN pode ser aberta anonimamente a qualquer momento por qualquer um, até mesmo sem a necessidade do acesso a internet. A carteira pode ser utilizada em diversos dispositivos como computadores, celulares, navegadores, inclusive na forma física igual a uma nota de dinheiro, e mesmo na forma de física impressa é impossível de ser falsificada, pois cada carteira possui um código único.
-					
-Este é um modelo simples com as informações básicas, um requerimento mínimo para impressão 
-				
-			
-			 		
-		
-			
-				
-					
-Qual a dificuldade para fazer um pagamento Conexão Coin?
-				
-			
-			
-				
-					
-Pagamentos COINN são mais fáceis de fazer do que compras feitas com cartão de crédito ou débito, e podem ser recebidos sem uma conta de comerciante. Os pagamentos são feitos a partir de uma de carteira, seja no seu computador ou celular, digitando o endereço do destinatário, o valor do pagamento e apertando enviar. Para tornar mais fácil de inserir o endereço de um destinatário, muitas carteiras podem obter o endereço por digitalização de um código QR, ou outras formas de conexão.
-					
-Posso ganhar dinheiro com Conexão Coin?
-					
-Você nunca deve esperar ficar rico com COINN ou com qualquer tecnologia emergente. É sempre importante ter cuidado com tudo o que parece bom demais para ser verdade ou desobedece regras econômicas básicas. COINN é um espaço crescente de inovação e há oportunidades de negócios, que também incluem riscos. Não há garantia de que o COINN vai continuar a crescer, embora seja muito provável a valorização, pois o mercado de criptomoedas movimenta bilhões de dólares diariamente. Existem várias maneiras de ganhar dinheiro com o COINN, como comprar, guardar e esperar a sua possivel supervalorização, por especulação ou execução de novos negócios. Todos estes métodos são competitivos e não há nenhuma garantia de lucro. Cabe a cada indivíduo fazer uma avaliação adequada dos custos e os riscos envolvidos em tal projeto.
-					
-Quais são as vantagens da Conexão coin?
-					
-a) Liberdade de Pagamento - É possível enviar e receber qualquer quantia de dinheiro instantaneamente em qualquer lugar do mundo a qualquer momento. Não há feriados, fronteiras ou limites impostos. A  COINN  permite que seus usuários estejam em pleno controle de seu dinheiro o tempo todo.
-					
-b) Taxas muito baixas - pagamentos com COINN  são atualmente processados em taxas extremamente baixas como $ 0,10 USD  (cinquenta centavos) que levam segundos, muito mais baixas do que cartão de crédito. Ou os usuários podem incluir taxas de transações para receber tratamento prioritário, o que pode resultar em transações instantâneas.
-					
-c) Menos riscos para os comerciantes - As transações de COINN são seguras, irreversível, e não contêm informações confidenciais ou pessoais dos clientes. Isso protege os comerciantes de perdas causadas por fraude ou estornos fraudulentos. Vantagem também para comércios onde cartões de crédito não estão disponíveis ou taxas de fraude são elevadas. O resultado líquido são taxas mais baixas, e menos custos administrativos.
-					
-d) Segurança e controle - Usuários do COINNl tem controle total de suas transações; é impossível que os comerciantes forcem cobranças indesejadas ou não notificadas como poderia ocorrer com outras formas de pagamento. Os pagamentos com COINN podem ser realizados sem vincular informações pessoais à transação. Isto oferece forte proteção contra furto de identidade.
-				
-			
-			
-				
-					
- 
-				
-			
-		
-		
-			
-				
-					
-Conexão coin é totalmente virtual e imaterial?
-				
-			
-			
-				
-					
-Conexão coin é tão virtual como os cartões de crédito e redes bancárias online que as pessoas utilizam todos os dias. Pode ser usado para pagar online e em lojas físicas, tal como qualquer outra forma de dinheiro. COINNs também podem ser trocados na forma física se impressos, mas pagar usando um telefone celular geralmente é mais conveniente. Saldos COINN não pode ser alterados de forma fraudulenta por nenhuma pessoa. Em outras palavras, os usuários COINN tem controle exclusivo sobre os seus fundos.
-					
-Conexão Coin  é anônimo?
-					
-A Conexão Coin é designada para permitir aos usuários enviar e receber pagamentos com um grande nível de privacidade. Entretanto, COINN pode não ser anônimo ou oferecer o mesmo nível de privacidade que o dinheiro de papel.
-					
-a) Pode não ser anônimo – se você comprar algo pessoalmente, ou informar que você fará/está fazendo o envio, esta pessoa saberá que você tem acesso daquela conta. E esta será uma forma de associar a conta a sua pessoa.
-					
-b) Pode ser completamente anônimo - Quando alguém cria uma carteira para armazenarCOINN  não é solicitado nenhuma informação, apenas é emitido uma senha para o acesso, tecnicamente chamada de chave privada, e é emitido também um número de conta, mais conhecido como endereço da conta. Você pode receber e transferir sem que haja qualquer forma de informação pessoal. Uma pessoa pode abrir quantas contas desejar, sem que qualquer um saiba, inclusive sem acesso a internet, bastando apenas acessar um gerador offline de carteiras para a criptomoeda COINN.
-					
-O que acontece quando a Conexão Coin  são perdidos?
-					
-Quando um usuário perde a carteira, seu dinheiro é retirado de circulação. Os COINN  perdidos ainda permanecem na block chain. No entanto, perder bitreais é mantê-los perdidos para sempre, porque não há nenhuma maneira de alguém encontrar a chave privada que lhes permitiria serem gastos novamente. Mas para isso não acontecer você tem diversas maneiras guardar o acesso da sua carteira, como guardar a chave privada num e-mail, usar um arquivo para login onde você que escolhe a senha, ou guardar num local seguro a sua chave privada impressa num Código QR.
-					
-E quanto a impostos?
-					
-conexão Coin não é uma moeda fiduciária com estado de moeda legal em nenhuma jurisdição, mas frequentemente os impostos se aplicam independentemente do meio utilizado. Há uma grande variedade de legislações em várias diferentes jurisdições. Um país pode fazer com que surja alguma de responsabilidade fiscal para o Conexão Coin , mas não pode ter controle das transferências, independente do país, e nem dos usuários. E esta é uma liberdade que jamais uma moeda fiduciária apreciará.
-				
-			
-			
-				
-					
+b) As payment for goods or services - accept COINN as a payment method. c) Miscellaneous - Shop with retailers, casual dealers, other bureaux de change, etc.
 
-				
-			
-		
-		
-			
-				
-					
-Conexão Coin  é útil para atividades ilegais?
-				
-			
-			
-				
-					
-Conexão Coin é dinheiro, e dinheiro sempre foi usado tanto para fins legais e ilegais. Dinheiro, cartões de crédito e sistemas bancários atuais superam amplamente qualquer método em termos de seu uso para financiar crimes. A COINNl pode trazer inovação significativa nos sistemas de pagamentos e os benefícios dessa inovação são muitas vezes consideradas como muito além de suas desvantagens potenciais. COINN  é um enorme passo em frente em ganhar dinheiro mais seguro e também poderia atuar como uma proteção significativa contra muitas formas de crime financeiro. Por exemplo,COINNs são completamente impossível de falsificar. Os usuários estão em pleno controle de seus pagamentos e não pode receber encargos não aprovadas, como a fraude de cartão de crédito. As transações de COINN  são irreversíveis e imune a cobranças fraudulentas. Foram levantadas algumas questões que a COINN  poderia ser mais atrativo para os criminosos, porque pode ser usado para fazer pagamentos privados e irreversíveis. No entanto, esses recursos já existem com o dinheiro e transferência bancária, que são amplamente utilizados e bem estabelecidos. O uso do COINN é, sem dúvida, submetido a regulamentos semelhantes aos que já estão em vigor dentro de sistemas financeiros existentes e o COINN não é suscetível de impedir que investigações criminais sejam conduzidas. Em geral, é comum para as descobertas importantes serem entendidas como duvidosas antes que seus benefícios sejam bem compreendidos. A Internet é um bom exemplo dentre muitos outros para ilustrar isso.
-					
-Conexão Coin pode ser regulamentado?
-					
-É possível regular o uso de COINN de forma similar a qualquer outro instrumento. Assim como o real, COINN pode ser usado para diversos fins, alguns desses podem ser considerados legítimos ou não, de acordo com a lei de cada jurisdição. Nesse sentido, COINN não é diferente de qualquer outra ferramenta ou recurso e pode ser sujeito a diferentes regulações em cada país. O uso de COINN pode ser dificultado por regulações restritivas. O desafio de reguladores é, normalmente, desenvolver soluções eficientes então o crescimento de mercados emergentes e negócios se desenvolve naturalmente.
-					
-O que determina o preço da Conexão Coin?
-					
-Os lotes irão determinar inicialmente o valor dos COINN. Após os todos os lotes serem comercializados, o preço de um COINNl será determinado pela lei da oferta e da procura. Há somente um número limitado de COINNs em circulação, mas quando 20 lotes forem comercializados, outros 20 automaticamente estarão disponíveis na ForkDelta, que é a casa de câmbio oficial do lançamento. A perspectiva de valorização levará o COINN a uma constante valorização progressiva. Estudos indicam que o Bitcoin levou uma década para se supervalorizar porque os usuários não tinha nenhuma perspectiva do potencial, isso fez inclusive com que muitos usuários gastassem milhares de bitcoins antes mesmo de uma valorização considerável. E combinando o poder da comunicação atual com uma clara perspectiva de valorização, faz com que o COINN tenha uma probabilidade inimaginável de avançar até centenas de lotes em questão de meses.
-				
-			
-			
-				
-					
- 
-				
-			
-		
-		
-			
-				
-					
-Como será a distribuição da Conexão Coin?
-				
-			
-			
-				
-					
-Você pode encontrar COINN em casa de câmbio, revendedores lojistas, entre outras opções, mas os lotes serão distribuídos na casa de câmbio ForkDelta, a cada 20 lotes comercializados, outros 20 automaticamente estarão disponíveis.
-					
-Por que a Conexão Coin  têm valor?
-					
-Conexão Coin  têm valor porque eles são úteis como uma forma de dinheiro. COINN tem as características de dinheiro (durabilidade, portabilidade, fungibilidade, a escassez, a divisibilidade e o reconhecimento) com base nas propriedades da matemática, em vez de depender de propriedades físicas (como ouro e prata) ou confiança nas autoridades centrais (como moedas fiduciárias). Em suma, o COINN é apoiado pela matemática. Com esses atributos, tudo o que é necessário para uma forma de dinheiro manter o valor é a confiança e adoção. No caso do COINN , isso pode ser medido pela sua crescente base de usuários. Tal como acontece com todas as moedas, o valor da COINN vem somente e diretamente das pessoas dispostas a aceitá-las como pagamento.
-					
-E quanto à proteção do consumidor?
-					
-COINN  está liberando as pessoas para fazer transações em seus próprios termos. Cada usuário pode enviar e receber pagamentos de forma semelhante ao dinheiro. Ao contrário de dinheiro e outros métodos de pagamento, COINN  sempre deixa uma prova pública de que a transação ocorreu, o que pode potencialmente ser usada em um recurso contra as empresas com práticas fraudulentas. A maneira que COINN  funciona permite que indivíduos e empresas se protejam contra estorno.
-					
-Esclarecimentos sobre Blockchain e CoinMarketCap.
-					
-Atualmente a Conexão Coin  utiliza a Ethereum Blockchain, por ser a melhor rede de criptomoedas da atualidade, novas plataforma sem taxas e tão rápida quanto a Ethereum são estudadas diariamente, mas nenhuma oferece a segurança da tecnologia Ethereum, então, sem previsões de migração. A COINN será listado em breve, no renomado CoinMarketCap assim que atingir a comercialização diária necessária, segundo novas regas do site.
-					
-Conexão Coin é um esquema de pirâmide?
-					
-Não, pois você não depende de terceiros, não existe níveis, nem programas de afiliados. Um esquema pirâmide é uma operação de investimento fraudulenta que paga retornos ao seus investidores com seu próprio dinheiro, ou com o dinheiro de investidores subsequentes. COINN é uma moeda sem autoridade central. Consequentemente, ninguém está em posição de realizar representações fraudulentas sobre o retorno de investimentos. Como qualquer outra moeda como o ouro, o Real , Dólar Norte-Americano, Euro, Yen etc.
-				
-			
-			
-				
-					
- 
-				
-			
-		
-		
-			
-				
-					
-Conexão Coin  não beneficia os que aderiram primeiro?
-				
-			
-			
-				
-					
-Alguns primeiros utilizadores podem possuir um grande número de COINNs porque eles aceitaram riscos e investiram. Muitos primeiros utilizadores gastarão grandes números de COINN o bastante algumas vezes antes deles se tornarem valiosos ou compraram somente quantias pequenas e não tiveram ganhos enormes. Isto é muito similar a investir em uma empresa iniciante que pode aumentar de valor através da sua utilidade e popularidade ou nunca deslanchar. COINN ainda está na sua infância e foi desenhado com uma visão de longuíssimo prazo, é difícil imaginar como ela poderia ser menos inclinada aos primeiros utilizadores, os usuários de hoje podem ou não ser os primeiros utilizadores de amanhã.
-					
-A quantidade finita de Conexão Coin  não será uma limitação?
-					
-COINN é único, pois, nunca serão criados mais de 1 Bilhão de COINN,s. No entanto, isso nunca vai ser uma limitação, pois as transações podem ser denominadas em sub-unidades menores que umCOINNl, como coins. Como por exemplo: 0,000 000 000 001.
-					
-E se alguém comprasse todos as COINN existentes?
-					
-Isso já ocorreu com algumas criptomoedas, mas a combinação dos lotes com a perspectiva de valorização barra este tipo de ação, pois a soma de todos os lotes será em torno de 10 bilhões de dolares, seria um desafio até mesmo para um grupo de compradores mais determinados. E se isso ocorrer algum dia, ninguém venderá um único COINN por menos de 22 mil dolares, tornando definitivamente uma criptomoeda muito mais valiosa para os que compraram antes deste ocorrido.
-					
-Por que eu tenho que esperar confirmações?
-					
-Receber um pagamento é quase instantâneo com a COINN. A confirmação significa que não há um consenso sobre a rede que os bitreais que você recebeu não foram enviados para qualquer outra pessoa e sejam considerados como sua propriedade.
-					
-Quanto será a taxa de transação?
-					
-A taxa não é relacionada com a quantidade de bitreais que são enviados, são em média  $ 0,10 USD , e são baseadas na plataforma do usuário. Se você estiver usando casas de câmbio, será descontado do próprio COINN, se você utilizar a plataforma Ethereum será descontado do seu saldo Ethereum. As taxas pode parecer extremamente baixa ao utilizar valores acima de $ 10,00 USD ou injustamente elevado se você gastar valores abaixos de  $ 1,00 UD. 
-				
-			
-			
-				
-					
- 
-				
-			
-		
-		
-			
-				
-					
-E se eu receber Conexão Coin quando o meu celular estiver desligado?
-				
-			
-			
-				
-					
-Tudo bem. Os COINN aparecerão na próxima vez que você visualizar sua carteira. COINN não são realmente recebidos pelo celular ou computador, as transferências são registradas na rede que é inclusive livre para consulta públicas. Se lhe forem enviados COINNs quando carteira não está online e mais tarde você iniciá-lo, os COINN aparecerão, é como receber dinheiro na sua conta do banco, só é necessária logar na sua carteira quando você deseja gastar COINNs.
+How does Coin Connection work?
 
-Conclusão:
-					
-MERCADOS ATUAIS LISTADOS NO CONEXÃO COIN
+The coin connection is stored in a digital account, technically called a wallet, which is similar to a bank account, where the user sends and receives bit rates. But unlike any administration, a COINN account can be opened anonymously at any time by anyone, even without the need for internet access. The wallet can be used on many devices such as computers, mobile phones, browsers, even in physical form equal to a money bill, and even in the form of printed physics is impossible to counterfeit, as each wallet has a unique code.
 
-A Conexão Coin suportará pares de negociação nas seguintes moedas:
-• BTC
-• ETH
-• USDT
-• TRON
-  Mais moedas podem ser adicionadas no futuro. Os mercados de negociação geralmente são decididos pela popularidade, credibilidade e longevidade da moeda que decide. Atualmente, não temos planos de apoiar moedas diretamente na bolsa.
-COBERTURA DO DISPOSITIVO
-  Forneceremos clientes de negociação de plataforma cruzada para:
-• Cliente de negociação baseado na Web
-• cliente nativo do Android
-• cliente nativo iOS
-SUPORTE MULTILINGUE
-  Apoiamos plataformas de negociação baseadas na Web em inglês, chinês, japonês e coreano. Nós
-ter gerentes de comunidade que também possam ajudar nos seguintes idiomas; Árabe, indonésio e
-Turco.
+This is a simple template with basic information, a minimum requirement for printing.
 
+How difficult is it to make a Coin Connection payment?
 
-			      
+COINN payments are easier to make than credit or debit card purchases, and can be received without a merchant account. Payments are made from a wallet, either on your computer or mobile phone, by entering the recipient's address, the payment amount and pressing send. To make it easier to enter a recipient's address, many wallets can get the address by scanning a QR code, or other forms of connection.
 
- Mensagem da Equipe
-		
-A Conexão Coin é uma nova forma de pagamento, com uma solida perspectiva. Proporciona liberdade, segurança, e transparência para o seu usuário. Capaz de resolver os problemas de qualquer transação comercial.  
+Can I make money with Coin Connection?
 
-MEMBROS DA EQUIPE
-A equipe da Conexão Coin  é formada por uma equipe de profissionais nos setores financeiro, tecnologia e blockchain.
+You should never expect to get rich with COINN or any emerging technology. It is always important to be careful about everything that sounds too good to be true or disobeyes basic economic rules. COINN is a growing space for innovation and there are business opportunities that also include risks. There is no guarantee that COINN will continue to grow, although appreciation is very likely as the cryptocurrency market moves billions of dollars daily. There are several ways to make money with COINN, such as buying, storing, and waiting for possible overvaluation by speculating or running new business. All of these methods are competitive and there is no guarantee of profit. It is up to each individual to make a proper assessment of the costs and risks involved in such a project.
 
+What are the advantages of coin connection?
 
-Amilton de Cristo
-Nômade digital com paixão por finanças, tecnologia 
-e doações. Fundador e CEO da Conexão Coin - COINN.
+a) Freedom of Payment - You can send and receive any amount of money instantly anywhere in the world at any time. There are no holidays, borders or limits imposed. COINN allows its users to be in full control of their money at all times.
 
+b) Very low rates - COINN payments are currently processed at extremely low rates like $ 0.10 (fifty cents) that take seconds, much lower than credit cards. Or users may include transaction fees to receive priority handling, which may result in instant transactions.
 
+c) Less risk to merchants - COINN transactions are secure, irreversible, and do not contain confidential or personal customer information. This protects traders from losses caused by fraud or fraudulent chargebacks. Advantage also for trades where credit cards are not available or fraud rates are high. The net result is lower fees, and less administrative costs.
 
-				 
-Naha fogaca
-Gerente de desenvolvimento de software          
-Relações  relações Internacionais
-VICE - PRESIDENTE DO PROJETO
-Conexão Coin - COINN 
+d) Security and control - COINNl users have full control of their transactions; It is impossible for merchants to force unwanted or unreported charges as could be the case with other forms of payment. COINN payments can be made without linking personal information to the transaction. This offers strong protection against identity theft.
+
+Is coin connection totally virtual and immaterial?
+
+Coin connection is as virtual as the credit cards and online banking networks that people use every day. It can be used to pay online and in physical stores, just like any other form of money. COINNs can also be exchanged in physical form if printed, but paying using a cell phone is usually more convenient. COINN balances cannot be fraudulently altered by anyone. In other words, COINN users have sole control over their funds.
+
+Is Coin Connection Anonymous?
+
+Coin Connection is designed to allow users to send and receive payments with a high level of privacy. However, COINN may not be anonymous or offer the same level of privacy as paper money.
+
+a) May not be anonymous - if you buy something in person, or report that you will be doing / sending it, this person will know that you have access to that account. And this will be a way to associate the account with you.
+
+b) May be completely anonymous - When someone creates a wallet to store COINN no information is requested, only a password is issued for access, technically called a private key, and an account number, better known as an account address, is also issued. . You may receive and transfer without any form of personal information. One can open as many accounts as they want without anyone knowing, even without internet access, just by accessing an offline wallet generator for the COINN cryptocurrency.
+
+What happens when the Coin Connection is lost?
+
+When a user loses his wallet, his money is withdrawn from circulation. Lost COINNs still remain in the block chain. However, losing bitreal is to keep them lost forever, because there is no way for anyone to find the private key that would allow them to be spent again. But to avoid that you have several ways to keep your wallet access, such as storing your private key in an email, using a login file where you choose your password, or storing your private key printed in a Secure Code. QR.
+
+What about taxes?
+
+Coin connection is not a statutory fiduciary currency in any jurisdiction, but often taxes apply regardless of the medium used. There are a wide variety of laws in many different jurisdictions. A country may cause some tax liability to arise for Connection Coin, but it may not have control of transfers, regardless of country, or users. And this is a freedom that no fiat currency will ever appreciate.
+
+Is Coin Connection useful for illegal activities?
+
+Coin connection is money, and money has always been used for both legal and illegal purposes. Money, credit cards, and current banking systems far surpass any method in terms of their use to finance crimes. COINNl can bring significant innovation in payment systems and the benefits of this innovation are often considered far beyond its potential disadvantages. COINN is a huge step forward in making safer money and could also act as a significant protection against many forms of financial crime. For example, COINNs are completely impossible to counterfeit. Users are in full control of their payments and cannot receive unapproved charges such as credit card fraud. COINN transactions are irreversible and immune to fraudulent charges. Some questions have been raised that COINN could be more attractive to criminals because it can be used to make private and irreversible payments. However, these features already exist with cash and bank transfer which are widely used and well established. The use of COINN is undoubtedly subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. Some questions have been raised that COINN could be more attractive to criminals because it can be used to make private and irreversible payments. However, these features already exist with cash and bank transfer which are widely used and well established. The use of COINN is undoubtedly subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. Some questions have been raised that COINN could be more attractive to criminals because it can be used to make private and irreversible payments. However, these features already exist with cash and bank transfer which are widely used and well established. The use of COINN is undoubtedly subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. However, these features already exist with cash and bank transfer which are widely used and well established. The use of COINN is undoubtedly subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. However, these features already exist with cash and bank transfer which are widely used and well established. The use of COINN is undoubtedly subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this. subject to regulations similar to those already in force within existing financial systems and COINN is not likely to prevent criminal investigations from being conducted. It is often common for important findings to be perceived as doubtful before their benefits are well understood. The Internet is a good example among many others to illustrate this.
+
+Can Coin Connection be Regulated?
+
+It is possible to regulate the use of COINN similar to any other instrument. Just like the real, COINN can be used for a variety of purposes, some of these may be considered legitimate or not, according to the law of each jurisdiction. In this sense, COINN is no different from any other tool or resource and may be subject to different regulations in each country. The use of COINN may be hampered by restrictive regulations. The challenge for regulators is usually to develop efficient solutions so the growth of emerging markets and businesses develops naturally.
+
+What determines the price of Coin Connection?
+
+Batches will initially determine the value of COINN. After all lots are traded, the price of one COINNl will be determined by the law of supply and demand. There are only a limited number of COINNs in circulation, but when 20 lots are traded, another 20 will automatically be available at ForkDelta, which is the official currency exchange for the release. The valuation perspective will lead COINN to a constant progressive appreciation. Studies indicate that it took Bitcoin a decade to overvalue because users had no prospect of potential, even causing many users to spend thousands of bitcoins even before considerable appreciation. And by combining the power of today's communication with a clear perspective of appreciation,
+
+What will the distribution of Coin Connection look like?
+
+You can find currency exchange COINN, retailers, among other options, but lots will be distributed at ForkDelta currency exchange, for every 20 lots traded, another 20 will automatically be available.
+
+Why does Coin Connection have value?
+
+Coin connection have value because they are useful as a form of money. COINN has the characteristics of money (durability, portability, fungibility, scarcity, divisibility and recognition) based on the properties of mathematics, rather than relying on physical properties (such as gold and silver) or reliance on central authorities (such as currencies). trustees). In short, COINN is supported by math. With these attributes, all that is required for a form of money to maintain value is trust and adoption. In the case of COINN, this can be measured by its growing user base. As with all currencies, the value of COINN comes only and directly from people willing to accept them as payment.
+
+What about consumer protection?
+
+COINN is freeing people to trade on their own terms. Each user can send and receive payments similar to cash. Unlike cash and other payment methods, COINN always leaves public proof that the transaction has occurred, which can potentially be used in an appeal against companies with fraudulent practices. The way COINN works allows individuals and businesses to protect themselves against chargeback.
+
+Blockchain and CoinMarketCap Clarifications.
+
+Coin Connection currently utilizes Ethereum Blockchain, as it is the best cryptocurrency network of today, new fee-free platforms as fast as Ethereum are studied daily, but none offer the security of Ethereum technology, so no migration predictions. COINN will soon be listed on the renowned CoinMarketCap as soon as it reaches the required daily marketing, according to new site rules.
+
+Is Coin Connection a Pyramid Scheme?
+
+No, because you don't depend on third parties, there are no levels, no affiliate programs. A pyramid scheme is a fraudulent investment transaction that pays returns to its investors with its own money, or with the money of subsequent investors. COINN is a currency without central authority. Consequently, no one is in a position to make fraudulent representations about return on investments. Like any other currency like Gold, Real, US Dollar, Euro, Yen etc.
+
+Coin Connection does not benefit those who joined first?
+
+Some early adopters may own a large number of COINNs because they have taken risks and invested. Many first time users will spend large numbers of COINN enough a few times before they become valuable or just bought small amounts and have not made huge gains. This is very similar to investing in a startup that can increase in value through its utility and popularity or never get started. COINN is still in its infancy and designed with a very long-term vision, it's hard to imagine how it could be less inclined to early users, today's users may or may not be the first users of tomorrow.
+
+Is the finite amount of Coin Connection not a limitation?
+
+COINN is unique as no more than 1 Billion COINN will be created. However, this will never be a limitation as transactions can be denominated in subunits smaller than a COINNl, such as coins. For example: 0.000 000 000 001.
+
+What if someone bought all existing COINN?
+
+This has already happened with some cryptocurrencies, but combining the lots with the prospect of appreciation bars this kind of action, since the sum of all lots will be around $ 10 billion, would be a challenge even for a larger group of buyers. determined. And if that ever happens, no one will sell a single COINN for less than $ 22,000, making it definitely a much more valuable cryptocurrency for those who bought before it happened.
+
+Why do I have to wait for confirmations?
+
+Receiving a payment is almost instant with COINN. Confirmation means that there is no consensus about the network that the bits you received were not sent to anyone else and are considered your property.
+
+How much will the transaction fee be?
+
+The fee is not related to the amount of bits that are sent, they average $ 0.10 USD, and are based on the user's platform. If you are using exchange offices, it will be deducted from COINN itself, if you use the Ethereum platform it will be deducted from your Ethereum balance. Fees may seem extremely low when using values ​​over $ 10.00 USD or unfairly high if you spend lower values ​​than $ 1.00 UD.
+
+What if I get Coin Connection when my phone is turned off?
+
+Okay. COINNs will appear the next time you view your wallet. COINN are not actually received by the mobile phone or computer, the transfers are recorded on the network which is even free for public consultation. If you are sent COINNs when wallet is not online and later you start it, COINNs will appear, it is like receiving money in your bank account, you only need to login to your wallet when you want to spend COINNs.
+
+Conclusion:
+
+CURRENT MARKETS LISTED IN THE COIN CONNECTION
+
+Coin Connection will support trading pairs in the following currencies: • BTC • ETH • USDT • TRON More currencies may be added in the future. Trading markets are usually decided by the popularity, credibility and longevity of the currency you decide. We currently have no plans to support currencies directly on the exchange. DEVICE COVERAGE We will provide cross platform trading clients for: • Web based trading client • Android native client • iOS native client MULTILINGUAL SUPPORT We support web based trading platforms in English, Chinese, Japanese and Korean. We have community managers who can also help in the following languages; Arabic, Indonesian and Turkish.
+
+Team Message
+The Coin Connection is a new form of payment with a solid perspective. Provides freedom, security, and transparency for its user. Able to solve the problems of any business transaction.
+
+TEAM MEMBERS The Coin Connection team consists of a team of professionals in the financial, technology and blockchain sectors.
+
+Amilton de Cristo Digital nomad with a passion for finance, technology and donations. Founder and CEO of Coin Connection - COINN.
+
+Naha fogaca Software Development Manager International Relations Relations VICE - PROJECT PRESIDENT Coin Connection - COINN
+
+TECHNICAL SUPPORT TEAM MEMBERS
+
+WJEFERON JUNIOR - (DIRECTOR OF TECHNOLOGY), CARLO AUGUSTO - (WEB FULLSTACK DEVELOPER), HELP ARTLE - (IT Technique is SUPPORT) Contact our center: https://conexaocoin.com/ https: // conexaocoin .com / contact server@conexaocoin.com https://twitter.com/conexaocoin https://www.instagram.com/conexaocoin/ https://www.facebook.com/conexaocoin/ https://discord.gg/ bhQReAB https://www.reddit.com/user/conexaocoin https://t.me/conexaocoin
 
  
-
-
-MEMBROS DA EQUIPE DE SUPORTE TÉCNICO
-
-WJEFERON JUNIOR - ( DIRETOR DE TECNOLOGIA), CARLO AUGUSTO - ( DESENVOLVEDOR DE WEB FULLSTACK
-), ARLETE DO SOCORRO - ( Técnica de TI é SUPORTE )
-Entre em contato com nossa central:
- https://conexaocoin.com/ 
-https://conexaocoin.com/contato 
-servidor@conexaocoin.com 
-https://twitter.com/conexaocoin
-https://www.instagram.com/conexaocoin/
-https://www.facebook.com/conexaocoin/
-https://discord.gg/bhQReAB 
-https://www.reddit.com/user/conexaocoin 
-https://t.me/conexaocoin   
-
-
-
-
-
- 
-		
-. 
-				
-			
-		
+  
