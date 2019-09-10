@@ -1,6 +1,6 @@
 Cryptocurrency
 
-According to the team, the COIN CONNECTION since its inception COINN's focus is to drive adoption among a large number of consumers number of consumers and merchants.
+According to the team, the Conexão coin since its inception COINN's focus is to drive adoption among a large number of consumers number of consumers and merchants.
 
 Content
 
@@ -54,33 +54,6 @@ It is a clear notion of COINN's valuation forecast. Having an estimate of price 
 
 three cents), and each next lot will cost 2.2% more, and they will decrease them exponentially by a dozen thousand.
 
-Example of lots:
-
-From lot 001 to 100 - 50,000 thousand units From lot 101 to 200 - 40,000 thousand units From lot 201 to 300 - 30,000 thousand units From lot 301 to 400 - 20,000 thousand units From lot 401 to 500 - 10,000 thousand units of
-
-Example of COINN prices per lot:
-
-Lots 1 COINN
-
-001 ° 00.000.43 010 ° 00.000.52 011 ° 00.000.53
-
-050 ° 00.001,25
-
-051 ° 00.001,28
-
-200 ° 00.032.67
-
-201 ° 00,033.39
-
-400 ° 00,371.52
-
-401 ° 02.537.32
-
-500 ° 22,359.67
-
-units per lot
-
-COINN. COINN. COINNl. COINN. COINN
 
 How to get COINN?
 
@@ -192,7 +165,7 @@ Conclusion:
 
 CURRENT MARKETS LISTED IN THE COIN CONNECTION
 
-Coin Connection will support trading pairs in the following currencies: • BTC • ETH • USDT • TRON More currencies may be added in the future. Trading markets are usually decided by the popularity, credibility and longevity of the currency you decide. We currently have no plans to support currencies directly on the exchange. DEVICE COVERAGE We will provide cross platform trading clients for: • Web based trading client • Android native client • iOS native client MULTILINGUAL SUPPORT We support web based trading platforms in English, Chinese, Japanese and Korean. We have community managers who can also help in the following languages; Arabic, Indonesian and Turkish.
+Coin Connection will support trading pairs in the following currencies: (ETH) More currencies may be added in the future. Trading markets are usually decided by the popularity, credibility and longevity of the currency you decide. We currently have no plans to support currencies directly on the exchange. DEVICE COVERAGE We will provide cross platform trading clients for: • Web based trading client • Android native client • iOS native client MULTILINGUAL SUPPORT We support web based trading platforms in English, Chinese, Japanese and Korean. We have community managers who can also help in the following languages; Arabic, Indonesian and Turkish.
 
 Team Message
 The Coin Connection is a new form of payment with a solid perspective. Provides freedom, security, and transparency for its user. Able to solve the problems of any business transaction.
