@@ -167,14 +167,6 @@ CURRENT MARKETS LISTED IN THE COIN CONNECTION
 
 Coin Connection will support trading pairs in the following currencies: (ETH) More currencies may be added in the future. Trading markets are usually decided by the popularity, credibility and longevity of the currency you decide. We currently have no plans to support currencies directly on the exchange. DEVICE COVERAGE We will provide cross platform trading clients for: • Web based trading client • Android native client • iOS native client MULTILINGUAL SUPPORT We support web based trading platforms in English, Chinese, Japanese and Korean. We have community managers who can also help in the following languages; Arabic, Indonesian and Turkish.
 
-Token Name: Conexão Coin
-Version: 0.1.0 ERC-20
-Coin / Token Symbol: COINN
-Contract:
-0x106f2d734e12545b4d78fc057934905508f1fe24
-Total Supply:
-1,000,000,000 COINN
-
 Team Message
 The Coin Connection is a new form of payment with a solid perspective. Provides freedom, security, and transparency for its user. Able to solve the problems of any business transaction.
 
@@ -184,9 +176,24 @@ Amilton de Cristo Digital nomad with a passion for finance, technology and donat
 
 Naha fogaca Software Development Manager International Relations Relations VICE - PROJECT PRESIDENT Coin Connection - COINN  https://www.linkedin.com/in/naha-fogaca-562581191/
 
+Token Name: Conexão Coin
+Version: 0.1.0 ERC-20
+Coin / Token Symbol: COINN
+Contract:
+0x106f2d734e12545b4d78fc057934905508f1fe24
+Total Supply:
+1,000,000,000 COINN
 
+Contact us for more information:
 
-Get in touch with our team: https://conexaocoin.com/ https: // conexaocoin .com / contact server@conexaocoin.com https://twitter.com/conexaocoin https://www.instagram.com/conexaocoin/ https://www.facebook.com/conexaocoin/ https://discord.gg/ bhQReAB https://www.reddit.com/user/conexaocoin https://t.me/conexaocoin
+official website: http://coinn.com.br/ 
+official email: conexaocoin@bol.com.br 
+twitter: https://twitter.com/conexaocoin 
+instagram: https://www.instagram.com/conexaocoin/
+facebook: https://www.facebook.com/conexaocoin/ 
+discord: https://discord.gg/ bhQReAB
+reddit: https://www.reddit.com/user/conexaocoin
+telegram: https://t.me/conexaocoin
 
  
   
